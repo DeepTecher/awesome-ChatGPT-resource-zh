@@ -69,6 +69,7 @@ ChatGPT模型是由[OpenAI](https://openai.com/)训练的大型语言模型，�
 
 - [英文版的ChatGPT调教指南](https://github.com/f/awesome-chatgpt-prompts)  :star::star::star::star::star:
 - [中文版的ChatGPT调教指南](https://github.com/PlexPt/awesome-chatgpt-prompts-zh)
+- [cn-personas](https://github.com/meiqiu912/cn-personas)：六个可直接复制的中文角色扮演人设提示词包（甲方、老会计、县城亲戚、压力面试官、老摊主、毒舌点评），粘进任意 AI 练难聊的对话，MIT 许可。
 
 ### 大佬与大模型
 > 近日，`ChatGPT`或者说是整个AI范式发生了变化，大佬们也开始着手在新的范式玩法上发力。我们期待着他们能够给我们带来更多成果。
